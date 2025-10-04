@@ -1,0 +1,10 @@
+name: Email Step Test
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cc0128001@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
